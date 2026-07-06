@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - CTF</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<nav>
+  <a href="/login">login</a>
+  <a href="/dashboard">dashboard</a>
+</nav>
+
+<body>
+  <h3>Agent database</h3>
+  <button class="btn-sort" onclick="toggleSort()">
+                        {% if request.args.get('order') == 'desc' %} ▼ {% else %} ▲ {% endif %}
+                    </button>
+  <table>
+    <tr>
+      <th>agent</th>
+      <th>description</th>
+    </tr>
+    {% for agent in agents %}
+      <tr>
+        <td>{{render_template_string(agent[0])}}</td>
+        <td>{{render_template_string(agent[1])}}</td>
+      </tr>
+    {% endfor %}
+        {% if msg %}
+        <p style="color: red;">{{ msg }}</p>
+        {% endif %}
+  <table>
+    <script>
+        function toggleSort() {
+            const urlParams = new URLSearchParams(window.location.search);
+            let currentOrder = urlParams.get('order') || 'asc';
+            let newOrder = (currentOrder.toLowerCase() === 'asc') ? 'desc' : 'asc';
+            urlParams.set('order', newOrder);
+            window.location.search = urlParams.toString();
+        }
+    </script>
+</body>
+</html>

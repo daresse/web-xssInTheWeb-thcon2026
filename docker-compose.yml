@@ -1,0 +1,21 @@
+services:
+  app:
+    # Nom de l'image qui sera construite
+    image: xss_in_the_web:latest
+    # Chemin vers le Dockerfile (le point signifie "ici")
+    build: .
+    # Nom du conteneur une fois lancé
+    container_name: xss_in_the_web
+    # Redémarrer automatiquement si le conteneur crash
+    restart: always
+    # Mapping des ports (Hôte:Conteneur)
+    # À adapter selon le port utilisé par votre application
+    ports:
+      - "5000:5000"
+    # Variables d'environnement
+    environment:
+      - ENV=production
+      - PYTHONUNBUFFERED=1
+    # Montage de volume (optionnel, utile pour le développement)
+    # volumes:
+    #   - .:/app

