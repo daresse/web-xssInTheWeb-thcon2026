@@ -56,7 +56,7 @@ def index():
                 rows += f"<tr><td>{agent[0]}</td><td>{agent[1]}</td></tr>"
     except Exception as e:
         print(e)
-        rows = f"<h3>SQL ERROR</h3><p>{{{{ msg }}}}</p>"
+        rows = f"<h3>Erreur SQL</h3><p>{{{{ msg }}}}</p>"
     full_template = f"""
         <!DOCTYPE html>
             <html lang="fr">
@@ -90,7 +90,7 @@ def view_result():
                 rows += f"<tr><td>{agent[0]}</td><td>{agent[1]}</td></tr>"
     except Exception as e:
         print(e)
-        rows = f"<h3>SQL Error</h3><p>{{{{ msg }}}}</p>"
+        rows = f"<h3>Erreur SQL</h3><p>{{{{ msg }}}}</p>"
     full_template = f"""
         <!DOCTYPE html>
             <html lang="fr">
