@@ -23,5 +23,7 @@ The challenge is in two part and both parts emphases on the hacker's ability to 
 
 ### Requirements : 1 instance per team cause a team could break the chall. If chall broken just run the docker again or the flask server again should fix.
 
-### NB. Le chall est faisable intégralement sans outils autre qu'un navigateur
+### NB. this challenge is doable using only a browser, no other tool needed
+
+### The solve in this repo is not up to date and was just minimal informations to help solve the challenge. [see the official writeup on my website](https://daresse.github.io)
 
