@@ -25,5 +25,5 @@ The challenge is in two part and both parts emphases on the hacker's ability to 
 
 ### NB. this challenge is doable using only a browser, no other tool needed
 
-### The solve in this repo is not up to date and was just minimal informations to help solve the challenge. [see the official writeup on my website](https://daresse.github.io)
+### The solve in this repo is not up to date and was just minimal informations to help solve the challenge. [see the official writeup on my website](https://daresse.github.io/posts/xssintheweb/)
 
